@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3a0052/krp/v1/juan/11
+seq: 11
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 麗澤論說集録跋伯父太史說經唯讀詩記為成書後再刋定迄於公劉之首章尚書自秦誓上至洛誥口授為講義其他則皆講說所及而門人記録之者也伯父無恙時固嘗以其多舛戒勿傳習而終不能止伯父殁流散益廣無所是正然其大義奧指蓋猶賴是以存而此編則先君子嘗所裒輯不可以不傳也故今仍据舊録頗附益次比之不敢輒為刪改若夫聽者之淺深記者之工拙則覽者當自得之喬季謹記
+  hash: sha256:7b3c1b88d7f86a372c1ff1853b3c86e6e19465b8d6afba8aa8595b8e3f44ed68
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3a0052_WYG_011-1a, image: WYG0703/WYG0703-0455a.png}
+metadata:
+  title: 麗澤論說集錄
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:58:53.358563'
+  juan_title: 跋
+  source:
+    repository: kanripo
+    path: KR3a0052/KR3a0052_011.txt
+hash: sha256:adb0cca3abd626d545b1cbe9496104d34e6ee971bbd0775aa4a1705db657668c
